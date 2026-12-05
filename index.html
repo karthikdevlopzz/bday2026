@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday, Amma</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Inter:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<audio id="song" src="assets/audio/amma-song.mp3" preload="auto" loop></audio>
+<div id="grain"></div><div id="cur"></div>
+<div class="ctl"><button id="pp">Pause</button><button id="mu">Mute</button><span id="note" hidden></span></div>
+<div id="lb"><img alt=""></div>
+<button id="begin"><span>Tap to begin</span></button>
+<main>
+<!-- 1 OPENING: photo is there from the first frame -->
+<section class="sc" id="open">
+  <img class="bgimg" src="assets/images/04-cake-feeding-appa.jpg" width="768" height="1024" alt="">
+  <img class="hero" src="assets/images/04-cake-feeding-appa.jpg" width="768" height="1024" alt="Amma at her birthday celebration">
+  <div class="shade"></div>
+  <div class="txt"><p class="l2">A little something for you, Amma.</p><p class="l1">To the woman who makes everything feel like home.</p>
+    <h1 class="hb"><span class="m"><span>HAPPY</span></span><span class="m"><span>BIRTHDAY.</span></span></h1>
+    <p class="yap">Yapppyyyy Birthdayyy Ammaaa!</p></div>
+  <div class="cue">scroll</div>
+</section>
+<!-- 2 SCOLDINGS: type-led, one small supporting memory -->
+<section class="sc" id="s1"><p data-split>Whose scoldings sound like <em>sweets</em> when in sugar cut.</p>
+  <figure class="sm"><img class="ph" src="assets/images/03-amma-red-saree-with-son.jpg" width="1200" height="1600" alt="Amma in a red saree with her son" loading="lazy"></figure></section>
+<!-- 3 SCREAMS: full-viewport portrait, hard cut -->
+<section class="sc" id="s2"><div class="a">Whose screams hit like</div>
+  <div class="pic"><img class="bgimg" src="assets/images/01-amma-peach-saree-mall.jpg" width="1200" height="1600" alt="" loading="lazy"><img class="fig" src="assets/images/01-amma-peach-saree-mall.jpg" width="1200" height="1600" alt="Amma, unimpressed" loading="lazy">
+  <b class="w1">sugar</b><b class="w2">after bitter.</b></div></section>
+<!-- 4 FOOD: masked type + one large editorial photograph -->
+<section class="sc" id="s3"><div class="heaven">HEAVEN</div>
+  <div class="ov"><figure class="fd"><img class="ph" src="assets/images/05-cake-feeding-amma.jpg" width="768" height="1024" alt="Amma feeding cake" loading="lazy"></figure>
+  <p class="food">Whose food tastes like heaven in paradise.</p></div></section>
+<!-- 5 PRESENCE: panoramic, calm becomes storm (scroll-scrubbed, no pin) -->
+<section class="sc" id="s4"><div class="view"><div class="pan"><img src="assets/images/06-terrace-golden-hour.jpg" width="1024" height="768" alt="Amma on the terrace" loading="lazy"></div>
+  <div class="calm">And whose presence feels like<br><span class="cw">calm winds</span><br><span class="cy">before cyclone.</span></div></div></section>
+<!-- 6 SIDE EFFECTS -->
+<section class="sc" id="s5"><h2><span class="m"><span>The side effects</span></span><span class="m"><span>of having</span></span><span class="m"><span class="g">Amma.</span></span></h2>
+  <ul class="fx"><li><i>01</i>Unlimited lectures.</li><li><i>02</i>Unexpected investigations.</li><li><i>03</i>Food that makes every restaurant irrelevant.</li>
+  <li><i>04</i>One look that explains everything.<img src="assets/images/01-amma-peach-saree-mall.jpg" style="object-position:50% 30%" alt="" width="40" height="40" loading="lazy"></li>
+  <li><i>05</i>Lifetime subscription to being her child.<small>auto-renews forever</small></li></ul></section>
+<!-- 7 CLIMAX: photograph stays (CSS sticky), her words scroll past at your pace -->
+<section class="sc" id="s6"><div class="stk"><img class="bgimg" src="assets/images/02-amma-cheek-pinch.jpg" width="1800" height="1315" alt="" loading="lazy"><img class="fig ph" src="assets/images/02-amma-cheek-pinch.jpg" width="1800" height="1315" alt="Amma smiling" loading="lazy"></div>
+  <div class="qs"><p class="q">Sometimes I irritate you.</p><p class="q">Sometimes I pretend not to listen.</p><p class="q">Sometimes I act like I don't care.</p>
+  <p class="q">But somewhere between all those little arguments, I know...</p><p class="q">There's no place that feels quite like home without you.</p><p class="q last">Love you, Amma.</p></div></section>
+<!-- 8 FINAL -->
+<section class="sc" id="s7"><p class="f">Enjoyyy your day, Amma.</p><p class="f">And looking forward to irritating you more...</p><p class="f">Because I'm on a sugar cut...</p><p class="f">And way too attracted to screams and sweets.</p>
+  <div class="lastwrap"><button id="last">One last thing</button></div><p class="fh">Forever your favourite headache.</p>
+  <div class="final"><button id="back">Back to the film</button><div class="row r1"></div><div class="row r2"></div>
+    <h2 class="ft"><span class="m"><span>HAPPY</span></span><span class="m"><span>BIRTHDAY,</span></span><span class="m"><span>AMMA.</span></span></h2><p class="sig">With unlimited love,<br>Your favourite source of irritation.</p></div></section>
+</main>
+<script src="assets/vendor/gsap.min.js"></script><script src="assets/vendor/ScrollTrigger.min.js"></script><script src="assets/vendor/lenis.min.js"></script>
+<script src="script.js"></script></body></html>
